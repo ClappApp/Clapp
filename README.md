@@ -1,50 +1,219 @@
-# Welcome to your Expo app 👋
+# Clapp
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern, open-source messenger built for Gen Z. Secure, minimal, fast. Clapp focuses on anonymous chats, seamless onboarding, and a clean, Figma-accurate mobile experience built with Expo.
 
-## Get started
+Clapp is currently under active development.
 
-1. Install dependencies
+## Official Page
 
-   ```bash
-   npm install
-   ```
+Clapp exists publicly only on LinkedIn:
+[https://www.linkedin.com/company/clappchat](https://www.linkedin.com/company/clappchat)
 
-2. Start the app
+## Vision
 
-   ```bash
-   npx expo start
-   ```
+Clapp aims to become the next-gen anonymous messenger where users can chat, discover, and participate in an economy-driven interaction layer. The app is private by design, mobile-first, and optimized for fast onboarding and engagement.
 
-In the output, you'll find options to open the app in a
+## Tech Stack
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+**Mobile App**
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+* Expo (React Native)
+* Expo Router (file-based navigation)
+* TypeScript
+* Expo Linear Gradient, Blur, Notifications
+* React Native Safe Area Context
 
-## Get a fresh project
+**Backend (Coming Soon)**
 
-When you're ready, run:
+* Node.js + TypeScript
+* PostgreSQL
+* WebSockets
+* Authentication + anonymous identity
 
-```bash
-npm run reset-project
+## Repository Structure (Current)
+
+```
+/app                # Expo mobile app
+/app/onboarding     # Onboarding screens
+/app/_layout.tsx    # Expo Router layout
+
+/server             # (Placeholder for backend service)
+/docs               # Documentation
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Installation & Setup
 
-## Learn more
+### 1. Install dependencies
 
-To learn more about developing your project with Expo, look at the following resources:
+```
+npm install
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### 2. Start the Expo development server
 
-## Join the community
+```
+npx expo start
+```
 
-Join our community of developers creating universal apps.
+### 3. Run the app
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+iOS Simulator, Android Emulator, or a physical device via Expo Go.
+
+## Features (Current Phase)
+
+* Figma-level onboarding screens
+* Anonymous user flow preparation
+* Gender selection
+* iOS notification permission integration
+* Birthday picker interface
+
+## Upcoming Features
+
+* Phone number–free authentication
+* Anonymous profile system
+* Chat engine (WebSocket-based)
+* Real-time message delivery
+* Wallet & earnings model
+* Discovery & matching
+* Server deployment setup
+* Persistent user state
+
+## Contributing
+
+Clapp is an early‑stage open-source project. We welcome contributions across mobile development, backend architecture, UI/UX, and documentation. To maintain quality and consistency, please follow the detailed workflow below.
+
+### Contribution Areas
+
+You may contribute to any of the following domains:
+
+**Mobile App (Expo + React Native)**
+
+* Onboarding improvements
+* UI components following Figma specs
+* Navigation structure (Expo Router)
+* Performance optimizations
+* Permissions & native module integrations
+
+**Backend (upcoming)**
+
+* Service architecture (Node.js + TypeScript)
+* Database design (PostgreSQL)
+* WebSocket messaging layer
+* Authentication & anonymity logic
+* API documentation
+
+**Design & Product**
+
+* Figma updates
+* UX flow enhancements
+* Motion design
+* Component guidelines
+
+**Documentation**
+
+* Setup improvements
+* Architecture diagrams
+* Feature specs
+* Developer guides
+
+### Development Workflow
+
+Follow the steps below to contribute effectively.
+
+#### 1. Fork the Repository
+
+Create your own fork of the repository and clone it locally:
+
+```
+git clone https://github.com/<your-username>/Clapp.git
+cd Clapp
+```
+
+#### 2. Create a Feature Branch
+
+Following the naming conventions:
+
+* `feature/<feature-name>`
+* `fix/<bug-name>`
+* `docs/<documentation-change>`
+
+Example:
+
+```
+git checkout -b feature/birthday-validation
+```
+
+#### 3. Install Dependencies
+
+```
+npm install
+```
+
+#### 4. Run the App in Development Mode
+
+```
+npx expo start
+```
+
+Ensure your changes work on both iOS and Android simulators when possible.
+
+#### 5. Code Style Guidelines
+
+Follow these internal standards:
+
+* Use **TypeScript** for all new files.
+* Follow **React Native best practices** (no inline styles unless necessary).
+* Keep components small, modular, and reusable.
+* Follow the Figma design exactly for UI elements.
+* Commit messages should follow the format:
+
+  * `feat: ...`
+  * `fix: ...`
+  * `refactor: ...`
+  * `docs: ...`
+
+#### 6. Testing
+
+Before submitting a PR, verify:
+
+* UI renders correctly on both platforms.
+* No TypeScript errors.
+* No ESLint warnings (ESLint config coming soon).
+* No console warnings in Expo.
+
+#### 7. Submit a Pull Request
+
+Push your branch:
+
+```
+git push origin feature/birthday-validation
+```
+
+Then open a Pull Request in the main repo.
+
+Your PR should include:
+
+* A clear description of the change
+* Screenshots or screen recordings if UI-related
+* Steps to test the change locally
+* Any considerations or limitations
+
+### Code Review Process
+
+* Maintainers review PRs in batches.
+* Requested changes must be resolved before merging.
+* Large features may require a spec discussion before development.
+
+### Security Practices
+
+* Never commit API keys or secrets.
+* Report security issues privately via LinkedIn (Clapp page).
+
+## License
+
+MIT License.
+
+## Contact
+
+Follow the official LinkedIn page for updates:
+[https://www.linkedin.com/company/clappchat](https://www.linkedin.com/company/clappchat)
